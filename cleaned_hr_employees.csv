@@ -1,0 +1,501 @@
+Employee_ID,Department,Job_Role,Gender,Age,Age_Group,Salary,Joining_Date,Leaving_Date,Attrition_Status,Tenure_Years,Performance_Rating,Performance_Category
+EMP1001,Operations,Operations Coordinator,Female,29,20-29,52300,2019-07-30,,Active,7.3,4,4 - Exceeds Expectations
+EMP1002,Finance,Junior Accountant,Female,21,20-29,49000,2019-01-23,,Active,7.9,3,3 - Meets Expectations
+EMP1003,Engineering,Software Engineer,Female,44,40-49,105500,2020-06-25,,Active,6.4,3,3 - Meets Expectations
+EMP1004,Finance,Financial Analyst,Female,32,30-39,73100,2019-10-03,,Active,7.2,3,3 - Meets Expectations
+EMP1005,Engineering,Data Analyst,Male,49,40-49,76300,2024-10-12,2026-04-25,Left,1.5,3,3 - Meets Expectations
+EMP1006,Customer Support,Support Team Lead,Male,38,30-39,85600,2024-12-12,,Active,2.0,5,5 - Outstanding
+EMP1007,Engineering,Junior Software Engineer,Male,24,20-29,67500,2018-11-27,,Active,8.0,4,4 - Exceeds Expectations
+EMP1008,Sales,Business Development Manager,Female,40,40-49,95700,2022-03-01,,Active,4.8,3,3 - Meets Expectations
+EMP1009,Operations,Operations Coordinator,Female,27,20-29,62500,2020-10-03,,Active,6.2,2,2 - Below Expectations
+EMP1010,Human Resources,Talent Acquisition Specialist,Female,48,40-49,56800,2020-07-31,,Active,6.3,4,4 - Exceeds Expectations
+EMP1011,Sales,Sales Representative,Male,52,50+,63600,2021-07-16,,Active,5.4,3,3 - Meets Expectations
+EMP1012,Finance,Finance Manager,Male,33,30-39,114200,2024-04-22,,Active,2.6,3,3 - Meets Expectations
+EMP1013,Sales,Sales Director,Male,36,30-39,129100,2023-09-23,,Active,3.2,3,3 - Meets Expectations
+EMP1014,Finance,Financial Analyst,Female,47,40-49,86300,2022-09-30,,Active,4.2,3,3 - Meets Expectations
+EMP1015,Customer Support,Support Team Lead,Female,46,40-49,65400,2025-08-22,,Active,1.3,4,4 - Exceeds Expectations
+EMP1016,Customer Support,Customer Success Specialist,Female,32,30-39,55700,2021-04-21,,Active,5.6,3,3 - Meets Expectations
+EMP1017,Human Resources,HR Generalist,Non-Binary,46,40-49,63900,2023-09-15,,Active,3.2,5,5 - Outstanding
+EMP1018,Sales,Sales Director,Female,33,30-39,144500,2019-10-28,,Active,7.1,3,3 - Meets Expectations
+EMP1019,Customer Support,Support Specialist,Female,37,30-39,38300,2019-04-08,,Active,7.6,5,5 - Outstanding
+EMP1020,Marketing,Brand Analyst,Male,29,20-29,76600,2018-11-23,,Active,8.0,2,2 - Below Expectations
+EMP1021,Engineering,QA Engineer,Female,26,20-29,81600,2023-05-05,,Active,3.6,5,5 - Outstanding
+EMP1022,Customer Support,Support Team Lead,Female,58,50+,82700,2025-09-30,,Active,1.2,3,3 - Meets Expectations
+EMP1023,Human Resources,HR Generalist,Male,38,30-39,72800,2019-05-15,2019-11-07,Left,0.5,3,3 - Meets Expectations
+EMP1024,Customer Support,Senior Support Agent,Female,29,20-29,50300,2025-02-01,2025-06-03,Left,0.3,2,2 - Below Expectations
+EMP1025,Finance,Junior Accountant,Female,25,20-29,63900,2020-05-31,,Active,6.5,3,3 - Meets Expectations
+EMP1026,Finance,Finance Manager,Male,44,40-49,124700,2020-02-23,,Active,6.8,2,2 - Below Expectations
+EMP1027,Sales,Business Development Manager,Male,52,50+,88600,2025-07-25,,Active,1.4,4,4 - Exceeds Expectations
+EMP1028,Engineering,DevOps Engineer,Male,49,40-49,102200,2020-10-19,,Active,6.1,3,3 - Meets Expectations
+EMP1029,Engineering,Software Engineer,Male,29,20-29,82900,2022-12-25,,Active,3.9,4,4 - Exceeds Expectations
+EMP1030,Engineering,DevOps Engineer,Non-Binary,48,40-49,96000,2019-01-22,,Active,7.9,5,5 - Outstanding
+EMP1031,Engineering,Data Analyst,Male,49,40-49,78100,2018-09-02,2023-04-18,Left,4.6,2,2 - Below Expectations
+EMP1032,Sales,Business Development Manager,Male,51,50+,121400,2025-06-08,,Active,1.5,4,4 - Exceeds Expectations
+EMP1033,Sales,Sales Representative,Female,39,30-39,47000,2021-07-12,,Active,5.4,2,2 - Below Expectations
+EMP1034,Customer Support,Senior Support Agent,Male,45,40-49,50600,2020-02-05,2022-12-24,Left,2.9,2,2 - Below Expectations
+EMP1035,Sales,Sales Director,Male,48,40-49,122600,2024-12-15,,Active,2.0,2,2 - Below Expectations
+EMP1036,Customer Support,Customer Success Specialist,Female,28,20-29,73900,2021-07-14,,Active,5.4,3,3 - Meets Expectations
+EMP1037,Operations,Operations Analyst,Male,51,50+,86600,2018-10-29,,Active,8.1,1,1 - Needs Improvement
+EMP1038,Customer Support,Support Specialist,Male,28,20-29,46300,2020-12-26,,Active,5.9,2,2 - Below Expectations
+EMP1039,Engineering,Software Engineer,Male,27,20-29,106700,2024-02-08,,Active,2.8,4,4 - Exceeds Expectations
+EMP1040,Human Resources,HR Coordinator,Female,39,30-39,48900,2025-06-14,,Active,1.5,2,2 - Below Expectations
+EMP1041,Sales,Sales Representative,Female,26,20-29,53900,2021-03-04,,Active,5.7,4,4 - Exceeds Expectations
+EMP1042,Engineering,DevOps Engineer,Female,38,30-39,127000,2020-10-29,,Active,6.1,5,5 - Outstanding
+EMP1043,Engineering,Data Analyst,Female,23,20-29,65100,2021-10-02,,Active,5.2,4,4 - Exceeds Expectations
+EMP1044,Sales,Business Development Manager,Female,42,40-49,121800,2018-02-13,,Active,8.8,2,2 - Below Expectations
+EMP1045,Operations,Supply Chain Analyst,Female,48,40-49,72100,2024-07-17,,Active,2.4,3,3 - Meets Expectations
+EMP1046,Engineering,Senior Software Engineer,Female,54,50+,114600,2022-01-09,,Active,4.9,3,3 - Meets Expectations
+EMP1047,Engineering,QA Engineer,Female,35,30-39,80300,2019-09-30,,Active,7.2,5,5 - Outstanding
+EMP1048,Engineering,Software Engineer,Female,22,20-29,89800,2021-09-26,,Active,5.2,4,4 - Exceeds Expectations
+EMP1049,Operations,Supply Chain Analyst,Male,47,40-49,83000,2019-03-23,2024-09-29,Left,5.5,3,3 - Meets Expectations
+EMP1050,Engineering,Data Analyst,Male,48,40-49,91100,2020-07-25,,Active,6.4,3,3 - Meets Expectations
+EMP1051,Sales,Account Manager,Female,53,50+,79100,2021-12-13,,Active,5.0,4,4 - Exceeds Expectations
+EMP1052,Human Resources,HR Generalist,Female,25,20-29,66600,2020-01-06,,Active,6.9,3,3 - Meets Expectations
+EMP1053,Engineering,QA Engineer,Male,45,40-49,85800,2021-07-12,,Active,5.4,3,3 - Meets Expectations
+EMP1054,Engineering,QA Engineer,Male,23,20-29,83200,2022-11-26,,Active,4.0,1,1 - Needs Improvement
+EMP1055,Customer Support,Senior Support Agent,Male,31,30-39,58800,2024-12-31,,Active,1.9,3,3 - Meets Expectations
+EMP1056,Operations,Operations Analyst,Male,43,40-49,75400,2021-09-02,,Active,5.2,3,3 - Meets Expectations
+EMP1057,Engineering,Data Analyst,Female,34,30-39,87200,2019-12-18,,Active,7.0,4,4 - Exceeds Expectations
+EMP1058,Customer Support,Support Specialist,Male,28,20-29,45000,2024-07-07,,Active,2.4,4,4 - Exceeds Expectations
+EMP1059,Sales,Account Executive,Female,47,40-49,73100,2025-05-26,,Active,1.5,2,2 - Below Expectations
+EMP1060,Operations,Operations Analyst,Male,52,50+,86600,2020-08-24,,Active,6.3,4,4 - Exceeds Expectations
+EMP1061,Engineering,Junior Software Engineer,Male,28,20-29,60400,2023-02-13,,Active,3.8,3,3 - Meets Expectations
+EMP1062,Engineering,DevOps Engineer,Male,34,30-39,111000,2019-09-01,2021-02-08,Left,1.4,4,4 - Exceeds Expectations
+EMP1063,Marketing,Digital Marketing Specialist,Male,52,50+,76800,2023-10-27,,Active,3.1,3,3 - Meets Expectations
+EMP1064,Finance,Junior Accountant,Male,28,20-29,65400,2024-04-12,,Active,2.6,3,3 - Meets Expectations
+EMP1065,Finance,Finance Manager,Female,46,40-49,127200,2019-10-18,,Active,7.1,4,4 - Exceeds Expectations
+EMP1066,Engineering,Software Engineer,Female,30,30-39,109800,2025-01-15,,Active,1.9,3,3 - Meets Expectations
+EMP1067,Operations,Supply Chain Analyst,Male,32,30-39,77700,2018-12-01,,Active,8.0,2,2 - Below Expectations
+EMP1068,Operations,Supply Chain Analyst,Male,35,30-39,70800,2024-02-05,2026-09-04,Left,2.6,3,3 - Meets Expectations
+EMP1069,Sales,Sales Director,Female,29,20-29,157700,2022-04-12,,Active,4.6,3,3 - Meets Expectations
+EMP1070,Sales,Business Development Manager,Female,55,50+,112500,2024-01-18,,Active,2.9,4,4 - Exceeds Expectations
+EMP1071,Customer Support,Senior Support Agent,Male,37,30-39,62300,2023-06-17,2025-12-21,Left,2.5,1,1 - Needs Improvement
+EMP1072,Operations,Operations Manager,Female,48,40-49,123000,2018-04-25,,Active,8.6,5,5 - Outstanding
+EMP1073,Operations,Operations Coordinator,Female,26,20-29,60100,2020-01-19,,Active,6.9,2,2 - Below Expectations
+EMP1074,Engineering,Senior Software Engineer,Male,57,50+,136800,2021-02-17,,Active,5.8,4,4 - Exceeds Expectations
+EMP1075,Engineering,Junior Software Engineer,Male,29,20-29,59700,2021-12-08,2025-11-01,Left,3.9,3,3 - Meets Expectations
+EMP1076,Engineering,Junior Software Engineer,Female,24,20-29,58700,2024-12-23,2025-07-18,Left,0.6,2,2 - Below Expectations
+EMP1077,Customer Support,Senior Support Agent,Male,37,30-39,60100,2019-11-23,,Active,7.0,4,4 - Exceeds Expectations
+EMP1078,Operations,Supply Chain Analyst,Female,25,20-29,79000,2018-04-20,,Active,8.6,5,5 - Outstanding
+EMP1079,Finance,Finance Manager,Male,51,50+,111000,2018-11-12,,Active,8.1,3,3 - Meets Expectations
+EMP1080,Engineering,DevOps Engineer,Female,49,40-49,134300,2019-05-15,,Active,7.5,4,4 - Exceeds Expectations
+EMP1081,Engineering,QA Engineer,Male,33,30-39,62300,2023-09-08,2026-04-15,Left,2.6,4,4 - Exceeds Expectations
+EMP1082,Marketing,Content Strategist,Male,33,30-39,70800,2023-03-03,,Active,3.7,4,4 - Exceeds Expectations
+EMP1083,Operations,Operations Analyst,Female,51,50+,79600,2023-06-08,,Active,3.5,3,3 - Meets Expectations
+EMP1084,Customer Support,Customer Success Specialist,Female,48,40-49,54800,2021-02-20,,Active,5.8,5,5 - Outstanding
+EMP1085,Customer Support,Support Team Lead,Male,44,40-49,75600,2020-01-19,,Active,6.9,3,3 - Meets Expectations
+EMP1086,Engineering,Senior Software Engineer,Female,51,50+,130100,2024-03-30,,Active,2.7,1,1 - Needs Improvement
+EMP1087,Engineering,DevOps Engineer,Male,39,30-39,110700,2025-10-03,,Active,1.2,3,3 - Meets Expectations
+EMP1088,Sales,Sales Representative,Male,29,20-29,58300,2025-10-08,,Active,1.1,3,3 - Meets Expectations
+EMP1089,Sales,Sales Director,Female,42,40-49,156100,2021-09-20,,Active,5.2,3,3 - Meets Expectations
+EMP1090,Sales,Account Executive,Male,28,20-29,82700,2019-05-09,,Active,7.6,4,4 - Exceeds Expectations
+EMP1091,Operations,Supply Chain Analyst,Male,37,30-39,69100,2024-08-15,,Active,2.3,3,3 - Meets Expectations
+EMP1092,Sales,Sales Representative,Female,31,30-39,52500,2022-01-22,2025-04-19,Left,3.2,2,2 - Below Expectations
+EMP1093,Engineering,Junior Software Engineer,Non-Binary,29,20-29,67600,2025-10-31,,Active,1.1,5,5 - Outstanding
+EMP1094,Marketing,Content Strategist,Female,40,40-49,59300,2023-04-11,,Active,3.6,3,3 - Meets Expectations
+EMP1095,Human Resources,HR Generalist,Female,37,30-39,61700,2018-09-29,2026-01-18,Left,7.3,3,3 - Meets Expectations
+EMP1096,Operations,Supply Chain Analyst,Male,40,40-49,70000,2018-12-19,,Active,8.0,5,5 - Outstanding
+EMP1097,Marketing,Digital Marketing Specialist,Female,34,30-39,70400,2022-12-23,,Active,3.9,3,3 - Meets Expectations
+EMP1098,Sales,Sales Director,Female,48,40-49,126500,2020-05-05,,Active,6.6,4,4 - Exceeds Expectations
+EMP1099,Engineering,Software Engineer,Male,24,20-29,88300,2018-01-15,,Active,8.9,3,3 - Meets Expectations
+EMP1100,Customer Support,Support Specialist,Male,44,40-49,42600,2023-02-07,2024-10-30,Left,1.7,2,2 - Below Expectations
+EMP1101,Marketing,Digital Marketing Specialist,Male,39,30-39,70400,2025-04-10,,Active,1.6,2,2 - Below Expectations
+EMP1102,Engineering,Junior Software Engineer,Male,25,20-29,77500,2024-05-24,,Active,2.5,5,5 - Outstanding
+EMP1103,Customer Support,Customer Success Specialist,Female,52,50+,60900,2023-08-16,,Active,3.3,3,3 - Meets Expectations
+EMP1104,Customer Support,Support Team Lead,Female,48,40-49,73200,2018-04-20,,Active,8.6,2,2 - Below Expectations
+EMP1105,Marketing,Content Strategist,Non-Binary,43,40-49,58800,2024-06-22,,Active,2.4,1,1 - Needs Improvement
+EMP1106,Customer Support,Support Team Lead,Female,34,30-39,84200,2022-11-25,,Active,4.0,4,4 - Exceeds Expectations
+EMP1107,Engineering,Senior Software Engineer,Male,39,30-39,118900,2019-10-25,,Active,7.1,3,3 - Meets Expectations
+EMP1108,Sales,Business Development Manager,Female,46,40-49,87400,2023-02-10,,Active,3.8,2,2 - Below Expectations
+EMP1109,Engineering,Data Analyst,Female,48,40-49,65000,2025-05-21,,Active,1.5,4,4 - Exceeds Expectations
+EMP1110,Engineering,QA Engineer,Male,46,40-49,76300,2025-01-09,2026-01-07,Left,1.0,3,3 - Meets Expectations
+EMP1111,Customer Support,Customer Success Specialist,Male,44,40-49,67900,2019-05-17,,Active,7.5,1,1 - Needs Improvement
+EMP1112,Marketing,Digital Marketing Specialist,Male,22,20-29,72100,2022-08-03,,Active,4.3,2,2 - Below Expectations
+EMP1113,Finance,Finance Manager,Female,49,40-49,108100,2023-08-08,,Active,3.3,5,5 - Outstanding
+EMP1114,Operations,Operations Manager,Female,44,40-49,104000,2023-02-18,,Active,3.8,3,3 - Meets Expectations
+EMP1115,Finance,Financial Analyst,Female,30,30-39,89300,2022-08-31,,Active,4.3,3,3 - Meets Expectations
+EMP1116,Sales,Sales Representative,Male,31,30-39,64200,2024-07-07,,Active,2.4,5,5 - Outstanding
+EMP1117,Engineering,QA Engineer,Male,32,30-39,78100,2024-02-08,,Active,2.8,3,3 - Meets Expectations
+EMP1118,Finance,Financial Analyst,Female,29,20-29,92000,2022-08-14,,Active,4.3,1,1 - Needs Improvement
+EMP1119,Operations,Operations Manager,Male,50,50+,98000,2023-07-26,,Active,3.4,5,5 - Outstanding
+EMP1120,Human Resources,HR Generalist,Female,49,40-49,72400,2019-02-17,,Active,7.8,3,3 - Meets Expectations
+EMP1121,Operations,Operations Manager,Female,33,30-39,92900,2023-04-12,,Active,3.6,4,4 - Exceeds Expectations
+EMP1122,Operations,Operations Manager,Female,56,50+,109500,2025-07-29,,Active,1.3,4,4 - Exceeds Expectations
+EMP1123,Sales,Business Development Manager,Female,30,30-39,89500,2020-08-23,,Active,6.3,4,4 - Exceeds Expectations
+EMP1124,Human Resources,HR Coordinator,Male,25,20-29,56500,2025-02-12,,Active,1.8,4,4 - Exceeds Expectations
+EMP1125,Engineering,Senior Software Engineer,Female,30,30-39,133300,2018-08-22,,Active,8.3,3,3 - Meets Expectations
+EMP1126,Engineering,QA Engineer,Male,43,40-49,86000,2020-01-12,2024-07-25,Left,4.5,2,2 - Below Expectations
+EMP1127,Customer Support,Senior Support Agent,Male,47,40-49,52700,2020-08-13,,Active,6.3,3,3 - Meets Expectations
+EMP1128,Engineering,Junior Software Engineer,Female,28,20-29,67400,2025-08-11,2026-05-04,Left,0.7,3,3 - Meets Expectations
+EMP1129,Human Resources,HR Generalist,Female,35,30-39,80600,2020-10-25,,Active,6.1,3,3 - Meets Expectations
+EMP1130,Human Resources,HR Manager,Male,41,40-49,108500,2024-06-16,,Active,2.5,3,3 - Meets Expectations
+EMP1131,Engineering,DevOps Engineer,Male,22,20-29,87600,2025-09-14,,Active,1.2,4,4 - Exceeds Expectations
+EMP1132,Finance,Finance Manager,Female,57,50+,116800,2020-08-04,,Active,6.3,4,4 - Exceeds Expectations
+EMP1133,Operations,Operations Analyst,Female,45,40-49,87100,2025-05-28,,Active,1.5,4,4 - Exceeds Expectations
+EMP1134,Engineering,DevOps Engineer,Female,31,30-39,123900,2018-05-21,,Active,8.5,3,3 - Meets Expectations
+EMP1135,Engineering,Senior Software Engineer,Male,42,40-49,123500,2020-04-06,,Active,6.7,2,2 - Below Expectations
+EMP1136,Human Resources,HR Generalist,Female,30,30-39,73800,2021-04-27,,Active,5.6,4,4 - Exceeds Expectations
+EMP1137,Engineering,Junior Software Engineer,Male,24,20-29,71000,2024-04-05,,Active,2.7,3,3 - Meets Expectations
+EMP1138,Engineering,QA Engineer,Male,33,30-39,82000,2025-07-20,,Active,1.4,3,3 - Meets Expectations
+EMP1139,Operations,Operations Analyst,Male,29,20-29,77400,2018-04-17,,Active,8.6,4,4 - Exceeds Expectations
+EMP1140,Sales,Sales Director,Male,31,30-39,150400,2025-11-15,,Active,1.0,3,3 - Meets Expectations
+EMP1141,Engineering,Junior Software Engineer,Male,28,20-29,61800,2019-02-07,,Active,7.8,3,3 - Meets Expectations
+EMP1142,Sales,Account Manager,Female,52,50+,92800,2024-01-26,,Active,2.8,3,3 - Meets Expectations
+EMP1143,Engineering,Data Analyst,Female,48,40-49,81000,2024-11-30,,Active,2.0,3,3 - Meets Expectations
+EMP1144,Engineering,Senior Software Engineer,Male,43,40-49,127500,2022-01-29,,Active,4.8,2,2 - Below Expectations
+EMP1145,Customer Support,Customer Success Specialist,Male,30,30-39,58200,2019-05-20,,Active,7.5,5,5 - Outstanding
+EMP1146,Engineering,Software Engineer,Female,41,40-49,79400,2018-07-31,,Active,8.3,4,4 - Exceeds Expectations
+EMP1147,Engineering,QA Engineer,Male,48,40-49,85100,2024-03-24,,Active,2.7,3,3 - Meets Expectations
+EMP1148,Finance,Senior Accountant,Female,54,50+,101500,2024-09-11,,Active,2.2,1,1 - Needs Improvement
+EMP1149,Engineering,Software Engineer,Female,47,40-49,89400,2019-03-31,2019-08-28,Left,0.4,4,4 - Exceeds Expectations
+EMP1150,Sales,Account Executive,Female,22,20-29,73400,2020-12-26,,Active,5.9,2,2 - Below Expectations
+EMP1151,Customer Support,Support Specialist,Male,46,40-49,43900,2023-10-08,,Active,3.1,3,3 - Meets Expectations
+EMP1152,Engineering,QA Engineer,Male,47,40-49,81600,2023-11-10,,Active,3.1,3,3 - Meets Expectations
+EMP1153,Engineering,Data Analyst,Female,35,30-39,87500,2019-03-23,,Active,7.7,3,3 - Meets Expectations
+EMP1154,Engineering,Junior Software Engineer,Male,23,20-29,60200,2019-06-05,,Active,7.5,3,3 - Meets Expectations
+EMP1155,Customer Support,Customer Success Specialist,Male,41,40-49,69400,2021-04-26,,Active,5.6,3,3 - Meets Expectations
+EMP1156,Engineering,DevOps Engineer,Male,42,40-49,137700,2024-03-12,,Active,2.7,4,4 - Exceeds Expectations
+EMP1157,Sales,Account Executive,Male,48,40-49,91700,2022-06-26,2025-02-14,Left,2.6,3,3 - Meets Expectations
+EMP1158,Sales,Account Manager,Male,33,30-39,92500,2023-05-01,,Active,3.6,2,2 - Below Expectations
+EMP1159,Engineering,Junior Software Engineer,Female,26,20-29,62300,2024-04-01,,Active,2.7,2,2 - Below Expectations
+EMP1160,Customer Support,Support Specialist,Male,49,40-49,48900,2022-10-03,,Active,4.2,4,4 - Exceeds Expectations
+EMP1161,Human Resources,HR Generalist,Male,40,40-49,74600,2020-05-25,,Active,6.5,2,2 - Below Expectations
+EMP1162,Marketing,Brand Analyst,Female,33,30-39,61800,2021-02-19,,Active,5.8,3,3 - Meets Expectations
+EMP1163,Marketing,Content Strategist,Female,43,40-49,58800,2018-05-03,,Active,8.6,3,3 - Meets Expectations
+EMP1164,Sales,Account Manager,Male,34,30-39,98500,2019-08-14,,Active,7.3,3,3 - Meets Expectations
+EMP1165,Engineering,DevOps Engineer,Non-Binary,24,20-29,129800,2020-06-04,,Active,6.5,3,3 - Meets Expectations
+EMP1166,Engineering,Senior Software Engineer,Female,53,50+,149200,2024-09-12,2025-05-21,Left,0.7,2,2 - Below Expectations
+EMP1167,Marketing,Content Strategist,Female,30,30-39,64500,2025-06-08,,Active,1.5,3,3 - Meets Expectations
+EMP1168,Sales,Account Executive,Female,25,20-29,84600,2022-10-31,,Active,4.1,2,2 - Below Expectations
+EMP1169,Customer Support,Customer Success Specialist,Male,34,30-39,71600,2018-08-17,2021-03-29,Left,2.6,1,1 - Needs Improvement
+EMP1170,Marketing,Brand Analyst,Male,25,20-29,58300,2023-08-04,,Active,3.3,4,4 - Exceeds Expectations
+EMP1171,Sales,Account Executive,Male,48,40-49,85200,2018-10-27,,Active,8.1,3,3 - Meets Expectations
+EMP1172,Sales,Business Development Manager,Female,56,50+,105500,2024-06-20,,Active,2.4,3,3 - Meets Expectations
+EMP1173,Operations,Operations Analyst,Male,22,20-29,72600,2019-12-09,,Active,7.0,4,4 - Exceeds Expectations
+EMP1174,Marketing,Brand Analyst,Male,49,40-49,61500,2020-09-27,,Active,6.2,3,3 - Meets Expectations
+EMP1175,Engineering,Senior Software Engineer,Female,36,30-39,133800,2019-11-24,,Active,7.0,2,2 - Below Expectations
+EMP1176,Customer Support,Senior Support Agent,Female,40,40-49,59500,2025-04-01,,Active,1.7,4,4 - Exceeds Expectations
+EMP1177,Engineering,Software Engineer,Male,26,20-29,82900,2019-12-31,,Active,6.9,5,5 - Outstanding
+EMP1178,Customer Support,Support Team Lead,Female,57,50+,83500,2025-03-22,,Active,1.7,4,4 - Exceeds Expectations
+EMP1179,Finance,Senior Accountant,Male,31,30-39,87400,2022-12-21,,Active,3.9,4,4 - Exceeds Expectations
+EMP1180,Customer Support,Customer Success Specialist,Male,31,30-39,67100,2023-01-30,,Active,3.8,1,1 - Needs Improvement
+EMP1181,Sales,Sales Representative,Female,38,30-39,57600,2023-03-15,,Active,3.7,3,3 - Meets Expectations
+EMP1182,Operations,Operations Coordinator,Male,47,40-49,63700,2025-04-27,,Active,1.6,3,3 - Meets Expectations
+EMP1183,Customer Support,Support Specialist,Male,47,40-49,51700,2021-11-11,2025-09-24,Left,3.9,5,5 - Outstanding
+EMP1184,Engineering,Software Engineer,Female,36,30-39,88400,2022-02-03,,Active,4.8,3,3 - Meets Expectations
+EMP1185,Sales,Account Manager,Female,30,30-39,95900,2025-02-01,2025-08-06,Left,0.5,4,4 - Exceeds Expectations
+EMP1186,Customer Support,Support Team Lead,Male,52,50+,86500,2024-10-08,,Active,2.1,4,4 - Exceeds Expectations
+EMP1187,Customer Support,Senior Support Agent,Female,38,30-39,60800,2019-06-17,,Active,7.5,3,3 - Meets Expectations
+EMP1188,Sales,Business Development Manager,Female,39,30-39,93400,2025-07-11,,Active,1.4,4,4 - Exceeds Expectations
+EMP1189,Human Resources,HR Coordinator,Female,35,30-39,52300,2022-01-26,,Active,4.8,1,1 - Needs Improvement
+EMP1190,Human Resources,HR Generalist,Female,37,30-39,64300,2020-07-20,,Active,6.4,5,5 - Outstanding
+EMP1191,Sales,Sales Representative,Male,39,30-39,62300,2018-06-08,,Active,8.5,4,4 - Exceeds Expectations
+EMP1192,Customer Support,Support Team Lead,Male,34,30-39,87700,2025-01-06,,Active,1.9,4,4 - Exceeds Expectations
+EMP1193,Sales,Business Development Manager,Male,52,50+,100600,2022-12-29,,Active,3.9,4,4 - Exceeds Expectations
+EMP1194,Marketing,Digital Marketing Specialist,Female,31,30-39,79700,2023-04-10,,Active,3.6,5,5 - Outstanding
+EMP1195,Operations,Operations Manager,Male,38,30-39,113000,2023-08-26,,Active,3.3,3,3 - Meets Expectations
+EMP1196,Marketing,Digital Marketing Specialist,Female,23,20-29,75000,2023-05-27,,Active,3.5,4,4 - Exceeds Expectations
+EMP1197,Engineering,QA Engineer,Female,31,30-39,62700,2019-10-23,,Active,7.1,3,3 - Meets Expectations
+EMP1198,Engineering,Data Analyst,Male,51,50+,72300,2023-01-26,,Active,3.8,5,5 - Outstanding
+EMP1199,Sales,Business Development Manager,Male,36,30-39,110300,2018-12-05,2020-04-13,Left,1.4,3,3 - Meets Expectations
+EMP1200,Marketing,Brand Analyst,Female,26,20-29,59300,2021-03-25,,Active,5.7,5,5 - Outstanding
+EMP1201,Marketing,Marketing Manager,Male,29,20-29,91200,2018-03-23,,Active,8.7,3,3 - Meets Expectations
+EMP1202,Customer Support,Support Team Lead,Male,38,30-39,72800,2021-05-22,,Active,5.5,2,2 - Below Expectations
+EMP1203,Operations,Operations Manager,Male,55,50+,120800,2024-09-14,,Active,2.2,3,3 - Meets Expectations
+EMP1204,Customer Support,Senior Support Agent,Male,29,20-29,59600,2020-09-16,2021-11-30,Left,1.2,3,3 - Meets Expectations
+EMP1205,Customer Support,Customer Success Specialist,Male,38,30-39,69800,2023-09-14,,Active,3.2,4,4 - Exceeds Expectations
+EMP1206,Engineering,Data Analyst,Male,34,30-39,77200,2020-11-08,,Active,6.1,4,4 - Exceeds Expectations
+EMP1207,Engineering,Software Engineer,Female,42,40-49,84800,2024-07-15,,Active,2.4,4,4 - Exceeds Expectations
+EMP1208,Engineering,QA Engineer,Male,42,40-49,65700,2025-09-09,,Active,1.2,3,3 - Meets Expectations
+EMP1209,Operations,Supply Chain Analyst,Male,46,40-49,75000,2018-06-05,2020-11-28,Left,2.5,3,3 - Meets Expectations
+EMP1210,Finance,Senior Accountant,Female,45,40-49,85000,2024-02-07,2026-02-28,Left,2.1,3,3 - Meets Expectations
+EMP1211,Engineering,Senior Software Engineer,Female,30,30-39,133800,2021-01-28,,Active,5.8,2,2 - Below Expectations
+EMP1212,Finance,Finance Manager,Female,41,40-49,120200,2020-02-09,,Active,6.8,3,3 - Meets Expectations
+EMP1213,Finance,Senior Accountant,Female,52,50+,85900,2018-11-24,,Active,8.0,3,3 - Meets Expectations
+EMP1214,Engineering,Senior Software Engineer,Male,31,30-39,133500,2025-06-04,,Active,1.5,3,3 - Meets Expectations
+EMP1215,Operations,Supply Chain Analyst,Female,33,30-39,74700,2018-06-27,,Active,8.4,4,4 - Exceeds Expectations
+EMP1216,Customer Support,Support Team Lead,Male,54,50+,66900,2018-11-08,,Active,8.1,4,4 - Exceeds Expectations
+EMP1217,Customer Support,Senior Support Agent,Female,33,30-39,62400,2018-05-27,2025-11-18,Left,7.5,2,2 - Below Expectations
+EMP1218,Sales,Business Development Manager,Female,30,30-39,95100,2025-08-17,,Active,1.3,3,3 - Meets Expectations
+EMP1219,Sales,Sales Representative,Female,38,30-39,57000,2022-06-23,,Active,4.4,3,3 - Meets Expectations
+EMP1220,Human Resources,HR Coordinator,Female,37,30-39,52500,2022-05-09,,Active,4.6,5,5 - Outstanding
+EMP1221,Marketing,Marketing Manager,Male,48,40-49,104700,2025-10-17,,Active,1.1,5,5 - Outstanding
+EMP1222,Engineering,Junior Software Engineer,Male,28,20-29,60900,2025-08-29,,Active,1.3,5,5 - Outstanding
+EMP1223,Operations,Operations Coordinator,Female,31,30-39,54800,2019-10-12,,Active,7.1,4,4 - Exceeds Expectations
+EMP1224,Operations,Operations Analyst,Male,25,20-29,68600,2019-07-27,,Active,7.3,3,3 - Meets Expectations
+EMP1225,Sales,Sales Director,Male,54,50+,156200,2019-06-20,,Active,7.4,4,4 - Exceeds Expectations
+EMP1226,Sales,Business Development Manager,Female,53,50+,111800,2024-06-16,,Active,2.5,2,2 - Below Expectations
+EMP1227,Operations,Operations Manager,Male,45,40-49,110600,2019-06-14,,Active,7.5,4,4 - Exceeds Expectations
+EMP1228,Operations,Supply Chain Analyst,Female,26,20-29,74200,2023-08-26,2024-08-04,Left,0.9,5,5 - Outstanding
+EMP1229,Customer Support,Customer Success Specialist,Male,32,30-39,59400,2021-11-22,,Active,5.0,5,5 - Outstanding
+EMP1230,Sales,Sales Representative,Male,42,40-49,63000,2021-02-02,2024-04-29,Left,3.2,2,2 - Below Expectations
+EMP1231,Engineering,DevOps Engineer,Male,52,50+,133100,2019-09-28,,Active,7.2,2,2 - Below Expectations
+EMP1232,Finance,Senior Accountant,Female,47,40-49,73300,2018-05-01,,Active,8.6,2,2 - Below Expectations
+EMP1233,Marketing,Brand Analyst,Female,46,40-49,76700,2022-09-07,2026-06-12,Left,3.8,4,4 - Exceeds Expectations
+EMP1234,Customer Support,Customer Success Specialist,Male,47,40-49,65300,2021-05-07,,Active,5.6,3,3 - Meets Expectations
+EMP1235,Engineering,Data Analyst,Male,28,20-29,76100,2024-10-24,,Active,2.1,2,2 - Below Expectations
+EMP1236,Sales,Account Manager,Non-Binary,33,30-39,94900,2022-03-02,2023-10-08,Left,1.6,3,3 - Meets Expectations
+EMP1237,Customer Support,Customer Success Specialist,Male,26,20-29,55200,2018-07-31,,Active,8.3,3,3 - Meets Expectations
+EMP1238,Customer Support,Senior Support Agent,Female,57,50+,53200,2021-09-07,,Active,5.2,5,5 - Outstanding
+EMP1239,Engineering,Software Engineer,Male,38,30-39,108600,2023-08-09,,Active,3.3,4,4 - Exceeds Expectations
+EMP1240,Engineering,Data Analyst,Male,52,50+,72900,2020-06-04,2023-10-29,Left,3.4,3,3 - Meets Expectations
+EMP1241,Customer Support,Support Team Lead,Male,29,20-29,68500,2022-11-05,,Active,4.1,2,2 - Below Expectations
+EMP1242,Sales,Business Development Manager,Male,41,40-49,88400,2024-05-28,,Active,2.5,3,3 - Meets Expectations
+EMP1243,Sales,Business Development Manager,Male,53,50+,121000,2021-02-23,,Active,5.8,4,4 - Exceeds Expectations
+EMP1244,Customer Support,Senior Support Agent,Non-Binary,41,40-49,60200,2021-10-24,,Active,5.1,3,3 - Meets Expectations
+EMP1245,Engineering,QA Engineer,Male,38,30-39,61300,2018-07-09,,Active,8.4,1,1 - Needs Improvement
+EMP1246,Marketing,Marketing Manager,Male,57,50+,119800,2019-07-31,,Active,7.3,3,3 - Meets Expectations
+EMP1247,Engineering,QA Engineer,Female,31,30-39,79500,2021-10-13,,Active,5.1,3,3 - Meets Expectations
+EMP1248,Customer Support,Customer Success Specialist,Male,39,30-39,64100,2021-09-22,,Active,5.2,4,4 - Exceeds Expectations
+EMP1249,Customer Support,Support Specialist,Female,30,30-39,48700,2024-07-01,,Active,2.4,3,3 - Meets Expectations
+EMP1250,Customer Support,Senior Support Agent,Female,52,50+,60500,2019-09-02,,Active,7.2,4,4 - Exceeds Expectations
+EMP1251,Customer Support,Support Specialist,Male,36,30-39,43100,2022-09-16,,Active,4.2,2,2 - Below Expectations
+EMP1252,Sales,Sales Director,Female,56,50+,124100,2019-07-24,,Active,7.4,3,3 - Meets Expectations
+EMP1253,Human Resources,HR Manager,Female,39,30-39,96300,2023-03-02,,Active,3.8,5,5 - Outstanding
+EMP1254,Sales,Account Manager,Female,35,30-39,101400,2020-10-10,,Active,6.1,3,3 - Meets Expectations
+EMP1255,Human Resources,HR Generalist,Female,44,40-49,64800,2025-10-02,,Active,1.2,4,4 - Exceeds Expectations
+EMP1256,Sales,Account Manager,Male,47,40-49,92200,2024-02-07,,Active,2.8,3,3 - Meets Expectations
+EMP1257,Marketing,Digital Marketing Specialist,Male,31,30-39,77400,2018-11-24,,Active,8.0,3,3 - Meets Expectations
+EMP1258,Engineering,Data Analyst,Male,48,40-49,82600,2021-01-19,,Active,5.9,5,5 - Outstanding
+EMP1259,Engineering,QA Engineer,Female,29,20-29,67900,2018-07-31,,Active,8.3,4,4 - Exceeds Expectations
+EMP1260,Operations,Operations Coordinator,Male,32,30-39,60500,2019-02-20,2025-07-22,Left,6.4,4,4 - Exceeds Expectations
+EMP1261,Human Resources,Talent Acquisition Specialist,Male,39,30-39,70600,2023-05-14,,Active,3.6,4,4 - Exceeds Expectations
+EMP1262,Sales,Account Manager,Female,58,50+,95200,2019-01-06,,Active,7.9,4,4 - Exceeds Expectations
+EMP1263,Operations,Operations Coordinator,Female,27,20-29,58700,2019-12-26,2024-09-06,Left,4.7,5,5 - Outstanding
+EMP1264,Marketing,Digital Marketing Specialist,Female,52,50+,63500,2018-06-07,,Active,8.5,1,1 - Needs Improvement
+EMP1265,Engineering,Senior Software Engineer,Male,49,40-49,147600,2023-11-22,,Active,3.0,3,3 - Meets Expectations
+EMP1266,Finance,Finance Manager,Male,54,50+,105400,2021-09-20,,Active,5.2,2,2 - Below Expectations
+EMP1267,Engineering,Software Engineer,Male,32,30-39,97300,2024-05-18,,Active,2.5,4,4 - Exceeds Expectations
+EMP1268,Customer Support,Support Team Lead,Female,45,40-49,75700,2018-12-26,2020-10-21,Left,1.8,3,3 - Meets Expectations
+EMP1269,Customer Support,Senior Support Agent,Male,41,40-49,55700,2023-01-08,,Active,3.9,4,4 - Exceeds Expectations
+EMP1270,Sales,Sales Director,Male,49,40-49,143600,2025-10-12,,Active,1.1,3,3 - Meets Expectations
+EMP1271,Customer Support,Senior Support Agent,Male,45,40-49,58200,2025-10-02,,Active,1.2,2,2 - Below Expectations
+EMP1272,Sales,Sales Director,Male,33,30-39,151300,2019-09-24,,Active,7.2,3,3 - Meets Expectations
+EMP1273,Sales,Sales Director,Female,53,50+,155200,2025-06-17,,Active,1.5,4,4 - Exceeds Expectations
+EMP1274,Operations,Operations Coordinator,Female,38,30-39,56900,2018-11-20,2025-04-10,Left,6.4,5,5 - Outstanding
+EMP1275,Finance,Financial Analyst,Female,26,20-29,69400,2021-09-09,,Active,5.2,4,4 - Exceeds Expectations
+EMP1276,Operations,Operations Manager,Male,45,40-49,117200,2018-08-20,,Active,8.3,3,3 - Meets Expectations
+EMP1277,Sales,Sales Representative,Female,43,40-49,55100,2018-04-04,,Active,8.7,3,3 - Meets Expectations
+EMP1278,Operations,Operations Coordinator,Male,33,30-39,47100,2024-01-30,,Active,2.8,5,5 - Outstanding
+EMP1279,Engineering,Data Analyst,Male,35,30-39,70900,2019-07-13,,Active,7.4,4,4 - Exceeds Expectations
+EMP1280,Operations,Operations Manager,Male,57,50+,113100,2023-01-16,,Active,3.9,4,4 - Exceeds Expectations
+EMP1281,Sales,Sales Director,Male,56,50+,142800,2019-05-05,,Active,7.6,2,2 - Below Expectations
+EMP1282,Customer Support,Senior Support Agent,Female,53,50+,48700,2021-05-11,,Active,5.6,3,3 - Meets Expectations
+EMP1283,Sales,Business Development Manager,Female,36,30-39,115200,2021-11-22,2026-03-15,Left,4.3,2,2 - Below Expectations
+EMP1284,Marketing,Content Strategist,Female,35,30-39,70100,2018-03-10,2025-02-03,Left,6.9,3,3 - Meets Expectations
+EMP1285,Engineering,QA Engineer,Female,49,40-49,61600,2020-10-03,,Active,6.2,4,4 - Exceeds Expectations
+EMP1286,Engineering,Software Engineer,Female,46,40-49,81700,2019-08-01,,Active,7.3,3,3 - Meets Expectations
+EMP1287,Marketing,Brand Analyst,Female,46,40-49,80000,2021-08-10,,Active,5.3,3,3 - Meets Expectations
+EMP1288,Human Resources,Talent Acquisition Specialist,Male,30,30-39,57000,2024-04-03,,Active,2.7,5,5 - Outstanding
+EMP1289,Finance,Finance Manager,Female,30,30-39,120600,2025-03-24,,Active,1.7,4,4 - Exceeds Expectations
+EMP1290,Sales,Business Development Manager,Male,38,30-39,109700,2020-01-28,,Active,6.8,4,4 - Exceeds Expectations
+EMP1291,Marketing,Brand Analyst,Female,26,20-29,73200,2018-08-29,,Active,8.3,3,3 - Meets Expectations
+EMP1292,Customer Support,Senior Support Agent,Male,37,30-39,54700,2021-09-18,,Active,5.2,4,4 - Exceeds Expectations
+EMP1293,Marketing,Content Strategist,Female,48,40-49,56200,2018-08-04,,Active,8.3,3,3 - Meets Expectations
+EMP1294,Customer Support,Support Specialist,Male,46,40-49,47600,2025-07-17,,Active,1.4,3,3 - Meets Expectations
+EMP1295,Finance,Senior Accountant,Male,58,50+,72500,2020-05-21,,Active,6.5,5,5 - Outstanding
+EMP1296,Engineering,Data Analyst,Female,44,40-49,84800,2020-04-21,,Active,6.6,3,3 - Meets Expectations
+EMP1297,Sales,Account Manager,Male,46,40-49,91300,2022-01-15,,Active,4.9,3,3 - Meets Expectations
+EMP1298,Finance,Finance Manager,Male,52,50+,128800,2021-08-08,,Active,5.3,5,5 - Outstanding
+EMP1299,Sales,Sales Director,Female,52,50+,129600,2018-03-12,,Active,8.7,3,3 - Meets Expectations
+EMP1300,Customer Support,Support Team Lead,Male,35,30-39,75800,2020-08-04,,Active,6.3,3,3 - Meets Expectations
+EMP1301,Customer Support,Customer Success Specialist,Male,48,40-49,68000,2025-03-17,,Active,1.7,4,4 - Exceeds Expectations
+EMP1302,Operations,Operations Analyst,Male,45,40-49,79900,2023-06-28,,Active,3.4,3,3 - Meets Expectations
+EMP1303,Human Resources,HR Coordinator,Female,48,40-49,57900,2018-11-05,,Active,8.1,5,5 - Outstanding
+EMP1304,Marketing,Marketing Manager,Male,49,40-49,101200,2018-10-10,2024-09-09,Left,5.9,4,4 - Exceeds Expectations
+EMP1305,Sales,Sales Representative,Female,43,40-49,65200,2023-06-07,2026-08-29,Left,3.2,4,4 - Exceeds Expectations
+EMP1306,Customer Support,Support Specialist,Male,45,40-49,42500,2024-01-08,2026-07-18,Left,2.5,5,5 - Outstanding
+EMP1307,Operations,Operations Manager,Female,58,50+,99700,2019-03-19,,Active,7.7,5,5 - Outstanding
+EMP1308,Engineering,QA Engineer,Female,48,40-49,71600,2021-01-03,2025-10-22,Left,4.8,4,4 - Exceeds Expectations
+EMP1309,Sales,Account Executive,Non-Binary,29,20-29,81700,2025-09-06,2026-11-02,Left,1.2,4,4 - Exceeds Expectations
+EMP1310,Marketing,Content Strategist,Male,34,30-39,68100,2023-05-08,2024-07-21,Left,1.2,2,2 - Below Expectations
+EMP1311,Engineering,Data Analyst,Female,32,30-39,83500,2019-01-30,,Active,7.8,5,5 - Outstanding
+EMP1312,Engineering,DevOps Engineer,Female,37,30-39,112800,2018-07-14,,Active,8.4,5,5 - Outstanding
+EMP1313,Sales,Sales Director,Female,30,30-39,93800,2021-07-16,2022-08-05,Left,1.1,1,1 - Needs Improvement
+EMP1314,Marketing,Marketing Manager,Female,38,30-39,96600,2024-05-02,,Active,2.6,3,3 - Meets Expectations
+EMP1315,Sales,Sales Director,Male,53,50+,129200,2025-09-28,,Active,1.2,4,4 - Exceeds Expectations
+EMP1316,Human Resources,HR Coordinator,Male,29,20-29,57700,2018-11-12,,Active,8.1,3,3 - Meets Expectations
+EMP1317,Human Resources,HR Manager,Female,39,30-39,86900,2025-02-14,,Active,1.8,3,3 - Meets Expectations
+EMP1318,Customer Support,Customer Success Specialist,Female,34,30-39,66200,2020-02-04,,Active,6.8,4,4 - Exceeds Expectations
+EMP1319,Engineering,QA Engineer,Male,29,20-29,83400,2018-11-02,2026-03-11,Left,7.4,2,2 - Below Expectations
+EMP1320,Engineering,Data Analyst,Male,25,20-29,68000,2018-01-26,,Active,8.8,5,5 - Outstanding
+EMP1321,Marketing,Content Strategist,Male,27,20-29,64100,2023-01-17,,Active,3.9,3,3 - Meets Expectations
+EMP1322,Engineering,Junior Software Engineer,Male,22,20-29,77600,2024-09-19,,Active,2.2,4,4 - Exceeds Expectations
+EMP1323,Engineering,Data Analyst,Male,24,20-29,88800,2024-04-14,,Active,2.6,5,5 - Outstanding
+EMP1324,Customer Support,Senior Support Agent,Female,34,30-39,52500,2021-01-10,,Active,5.9,3,3 - Meets Expectations
+EMP1325,Engineering,Data Analyst,Male,31,30-39,80900,2018-11-16,,Active,8.0,3,3 - Meets Expectations
+EMP1326,Operations,Operations Manager,Female,35,30-39,118000,2019-03-19,2023-11-23,Left,4.7,2,2 - Below Expectations
+EMP1327,Sales,Sales Director,Male,56,50+,141600,2022-12-13,,Active,4.0,3,3 - Meets Expectations
+EMP1328,Finance,Financial Analyst,Male,41,40-49,86800,2020-04-06,,Active,6.7,3,3 - Meets Expectations
+EMP1329,Sales,Account Manager,Male,51,50+,90700,2023-07-09,,Active,3.4,5,5 - Outstanding
+EMP1330,Sales,Account Manager,Female,41,40-49,82000,2019-04-16,,Active,7.6,5,5 - Outstanding
+EMP1331,Human Resources,Talent Acquisition Specialist,Female,39,30-39,55900,2023-03-10,,Active,3.7,5,5 - Outstanding
+EMP1332,Marketing,Content Strategist,Female,47,40-49,63400,2025-07-23,,Active,1.4,3,3 - Meets Expectations
+EMP1333,Engineering,DevOps Engineer,Male,35,30-39,119700,2018-11-03,,Active,8.1,3,3 - Meets Expectations
+EMP1334,Customer Support,Support Team Lead,Female,54,50+,76800,2024-01-13,,Active,2.9,3,3 - Meets Expectations
+EMP1335,Engineering,Software Engineer,Female,33,30-39,88900,2025-04-08,,Active,1.6,4,4 - Exceeds Expectations
+EMP1336,Operations,Operations Manager,Female,39,30-39,116200,2019-03-14,,Active,7.7,1,1 - Needs Improvement
+EMP1337,Customer Support,Senior Support Agent,Male,41,40-49,63200,2025-08-19,,Active,1.3,3,3 - Meets Expectations
+EMP1338,Sales,Sales Representative,Male,31,30-39,58600,2018-12-22,,Active,7.9,2,2 - Below Expectations
+EMP1339,Engineering,Senior Software Engineer,Male,54,50+,125600,2023-11-09,,Active,3.1,3,3 - Meets Expectations
+EMP1340,Sales,Business Development Manager,Male,38,30-39,87900,2019-04-21,,Active,7.6,1,1 - Needs Improvement
+EMP1341,Engineering,Software Engineer,Female,45,40-49,94000,2023-10-19,2026-06-08,Left,2.6,2,2 - Below Expectations
+EMP1342,Human Resources,Talent Acquisition Specialist,Female,42,40-49,61000,2020-02-07,,Active,6.8,4,4 - Exceeds Expectations
+EMP1343,Engineering,QA Engineer,Female,36,30-39,79400,2022-10-30,,Active,4.1,3,3 - Meets Expectations
+EMP1344,Engineering,DevOps Engineer,Female,24,20-29,132800,2019-02-25,,Active,7.8,4,4 - Exceeds Expectations
+EMP1345,Sales,Account Executive,Male,30,30-39,94100,2023-12-06,,Active,3.0,5,5 - Outstanding
+EMP1346,Sales,Business Development Manager,Female,40,40-49,108100,2023-02-23,,Active,3.8,4,4 - Exceeds Expectations
+EMP1347,Operations,Operations Analyst,Female,40,40-49,64800,2025-07-19,2026-03-22,Left,0.7,2,2 - Below Expectations
+EMP1348,Engineering,Senior Software Engineer,Female,45,40-49,137500,2022-09-14,,Active,4.2,3,3 - Meets Expectations
+EMP1349,Sales,Business Development Manager,Female,51,50+,96400,2024-03-26,,Active,2.7,2,2 - Below Expectations
+EMP1350,Engineering,Data Analyst,Female,49,40-49,76800,2018-02-13,,Active,8.8,3,3 - Meets Expectations
+EMP1351,Sales,Sales Director,Male,44,40-49,146800,2025-09-09,,Active,1.2,3,3 - Meets Expectations
+EMP1352,Sales,Account Executive,Male,22,20-29,76500,2021-04-15,2023-02-25,Left,1.9,1,1 - Needs Improvement
+EMP1353,Engineering,Data Analyst,Female,46,40-49,90100,2023-07-26,2024-06-13,Left,0.9,3,3 - Meets Expectations
+EMP1354,Sales,Sales Director,Female,40,40-49,155500,2018-06-24,,Active,8.4,4,4 - Exceeds Expectations
+EMP1355,Engineering,Data Analyst,Male,48,40-49,86400,2020-10-14,,Active,6.1,3,3 - Meets Expectations
+EMP1356,Sales,Account Manager,Female,31,30-39,84400,2019-04-30,,Active,7.6,4,4 - Exceeds Expectations
+EMP1357,Marketing,Brand Analyst,Female,41,40-49,78700,2022-10-24,2024-03-20,Left,1.4,2,2 - Below Expectations
+EMP1358,Marketing,Content Strategist,Female,39,30-39,59200,2024-09-14,,Active,2.2,3,3 - Meets Expectations
+EMP1359,Operations,Operations Analyst,Female,52,50+,78900,2025-08-18,,Active,1.3,4,4 - Exceeds Expectations
+EMP1360,Marketing,Marketing Manager,Female,37,30-39,94300,2019-07-02,,Active,7.4,3,3 - Meets Expectations
+EMP1361,Marketing,Marketing Manager,Male,47,40-49,103600,2025-01-19,,Active,1.9,3,3 - Meets Expectations
+EMP1362,Operations,Operations Coordinator,Male,45,40-49,54100,2025-10-20,,Active,1.1,5,5 - Outstanding
+EMP1363,Human Resources,HR Generalist,Female,49,40-49,61100,2023-02-25,,Active,3.8,4,4 - Exceeds Expectations
+EMP1364,Finance,Finance Manager,Male,42,40-49,111900,2023-07-24,,Active,3.4,3,3 - Meets Expectations
+EMP1365,Sales,Sales Director,Male,56,50+,151800,2021-11-12,,Active,5.1,5,5 - Outstanding
+EMP1366,Engineering,DevOps Engineer,Female,36,30-39,96100,2019-05-28,,Active,7.5,5,5 - Outstanding
+EMP1367,Sales,Business Development Manager,Male,51,50+,93600,2025-04-20,,Active,1.6,3,3 - Meets Expectations
+EMP1368,Finance,Junior Accountant,Female,25,20-29,50700,2022-03-08,,Active,4.7,4,4 - Exceeds Expectations
+EMP1369,Engineering,DevOps Engineer,Male,44,40-49,110300,2022-10-29,,Active,4.1,4,4 - Exceeds Expectations
+EMP1370,Engineering,Data Analyst,Male,40,40-49,72400,2023-11-02,2026-01-03,Left,2.2,4,4 - Exceeds Expectations
+EMP1371,Marketing,Marketing Manager,Female,44,40-49,90600,2020-07-30,,Active,6.3,3,3 - Meets Expectations
+EMP1372,Engineering,Senior Software Engineer,Male,38,30-39,121000,2022-04-21,,Active,4.6,4,4 - Exceeds Expectations
+EMP1373,Engineering,DevOps Engineer,Male,38,30-39,131900,2018-02-08,,Active,8.8,4,4 - Exceeds Expectations
+EMP1374,Sales,Account Executive,Female,26,20-29,89000,2024-12-02,,Active,2.0,4,4 - Exceeds Expectations
+EMP1375,Engineering,Junior Software Engineer,Male,22,20-29,77300,2022-04-26,,Active,4.6,3,3 - Meets Expectations
+EMP1376,Marketing,Digital Marketing Specialist,Male,24,20-29,62100,2024-03-20,,Active,2.7,4,4 - Exceeds Expectations
+EMP1377,Sales,Sales Representative,Female,43,40-49,54900,2020-04-25,,Active,6.6,3,3 - Meets Expectations
+EMP1378,Operations,Operations Analyst,Female,47,40-49,69800,2023-07-25,,Active,3.4,3,3 - Meets Expectations
+EMP1379,Operations,Operations Coordinator,Female,22,20-29,56800,2021-07-24,,Active,5.4,2,2 - Below Expectations
+EMP1380,Customer Support,Customer Success Specialist,Female,27,20-29,67400,2018-10-30,2022-01-05,Left,3.2,1,1 - Needs Improvement
+EMP1381,Engineering,Junior Software Engineer,Female,27,20-29,74600,2021-03-23,,Active,5.7,4,4 - Exceeds Expectations
+EMP1382,Sales,Business Development Manager,Male,46,40-49,120200,2024-12-02,2025-05-21,Left,0.5,2,2 - Below Expectations
+EMP1383,Customer Support,Senior Support Agent,Non-Binary,33,30-39,65600,2021-09-04,,Active,5.2,3,3 - Meets Expectations
+EMP1384,Marketing,Content Strategist,Male,35,30-39,57800,2018-08-30,,Active,8.3,3,3 - Meets Expectations
+EMP1385,Engineering,QA Engineer,Female,31,30-39,81800,2025-05-23,,Active,1.5,4,4 - Exceeds Expectations
+EMP1386,Operations,Operations Coordinator,Male,52,50+,56400,2023-11-17,,Active,3.0,3,3 - Meets Expectations
+EMP1387,Engineering,Senior Software Engineer,Male,53,50+,129600,2019-05-03,2024-05-24,Left,5.1,4,4 - Exceeds Expectations
+EMP1388,Sales,Sales Representative,Male,40,40-49,65600,2018-11-16,,Active,8.0,3,3 - Meets Expectations
+EMP1389,Engineering,QA Engineer,Male,27,20-29,68400,2019-03-02,,Active,7.8,5,5 - Outstanding
+EMP1390,Engineering,DevOps Engineer,Male,23,20-29,95800,2020-10-02,,Active,6.2,1,1 - Needs Improvement
+EMP1391,Finance,Financial Analyst,Female,49,40-49,65200,2024-03-18,,Active,2.7,4,4 - Exceeds Expectations
+EMP1392,Operations,Supply Chain Analyst,Male,35,30-39,83600,2021-08-07,2023-12-08,Left,2.3,3,3 - Meets Expectations
+EMP1393,Engineering,DevOps Engineer,Female,27,20-29,109600,2023-10-18,,Active,3.1,5,5 - Outstanding
+EMP1394,Engineering,Data Analyst,Female,46,40-49,92700,2021-06-30,,Active,5.4,3,3 - Meets Expectations
+EMP1395,Engineering,Software Engineer,Male,47,40-49,97900,2024-12-29,,Active,1.9,3,3 - Meets Expectations
+EMP1396,Human Resources,Talent Acquisition Specialist,Female,39,30-39,63000,2019-09-13,,Active,7.2,1,1 - Needs Improvement
+EMP1397,Engineering,Senior Software Engineer,Female,51,50+,112600,2021-10-08,,Active,5.1,1,1 - Needs Improvement
+EMP1398,Marketing,Brand Analyst,Male,38,30-39,65800,2022-09-20,2023-10-06,Left,1.0,3,3 - Meets Expectations
+EMP1399,Operations,Operations Coordinator,Male,29,20-29,62000,2022-08-23,,Active,4.3,4,4 - Exceeds Expectations
+EMP1400,Human Resources,HR Coordinator,Female,39,30-39,46200,2025-02-27,2025-07-30,Left,0.4,4,4 - Exceeds Expectations
+EMP1401,Sales,Account Executive,Male,30,30-39,82600,2022-06-02,,Active,4.5,4,4 - Exceeds Expectations
+EMP1402,Sales,Account Manager,Male,35,30-39,74500,2024-07-26,2026-01-27,Left,1.5,2,2 - Below Expectations
+EMP1403,Customer Support,Support Team Lead,Male,40,40-49,71800,2023-01-30,,Active,3.8,3,3 - Meets Expectations
+EMP1404,Engineering,Software Engineer,Female,31,30-39,80600,2020-06-03,,Active,6.5,4,4 - Exceeds Expectations
+EMP1405,Engineering,Software Engineer,Female,34,30-39,111600,2018-07-24,,Active,8.4,4,4 - Exceeds Expectations
+EMP1406,Human Resources,HR Coordinator,Female,49,40-49,51400,2024-03-31,,Active,2.7,4,4 - Exceeds Expectations
+EMP1407,Customer Support,Senior Support Agent,Male,30,30-39,55300,2019-06-24,,Active,7.4,3,3 - Meets Expectations
+EMP1408,Operations,Operations Coordinator,Female,30,30-39,47500,2018-04-04,,Active,8.7,5,5 - Outstanding
+EMP1409,Operations,Supply Chain Analyst,Male,49,40-49,70900,2019-05-21,,Active,7.5,1,1 - Needs Improvement
+EMP1410,Engineering,QA Engineer,Male,45,40-49,72900,2023-07-30,,Active,3.3,1,1 - Needs Improvement
+EMP1411,Engineering,Software Engineer,Female,30,30-39,96300,2023-01-05,2026-09-24,Left,3.7,5,5 - Outstanding
+EMP1412,Customer Support,Customer Success Specialist,Male,50,50+,70000,2023-05-21,,Active,3.5,2,2 - Below Expectations
+EMP1413,Engineering,Software Engineer,Female,47,40-49,94300,2025-01-31,,Active,1.8,5,5 - Outstanding
+EMP1414,Engineering,Data Analyst,Female,33,30-39,80700,2024-02-13,,Active,2.8,4,4 - Exceeds Expectations
+EMP1415,Customer Support,Customer Success Specialist,Male,27,20-29,52900,2021-08-03,2026-05-19,Left,4.8,3,3 - Meets Expectations
+EMP1416,Marketing,Content Strategist,Female,37,30-39,67300,2022-01-08,,Active,4.9,4,4 - Exceeds Expectations
+EMP1417,Human Resources,HR Coordinator,Male,29,20-29,48400,2023-12-30,,Active,2.9,4,4 - Exceeds Expectations
+EMP1418,Engineering,Software Engineer,Female,47,40-49,103500,2021-12-28,,Active,4.9,5,5 - Outstanding
+EMP1419,Engineering,Software Engineer,Female,47,40-49,101500,2024-08-24,,Active,2.3,1,1 - Needs Improvement
+EMP1420,Human Resources,Talent Acquisition Specialist,Female,28,20-29,71100,2024-02-03,,Active,2.8,3,3 - Meets Expectations
+EMP1421,Engineering,Software Engineer,Female,22,20-29,109300,2018-01-07,,Active,8.9,3,3 - Meets Expectations
+EMP1422,Marketing,Brand Analyst,Female,51,50+,68600,2018-09-05,,Active,8.2,1,1 - Needs Improvement
+EMP1423,Finance,Junior Accountant,Female,26,20-29,50400,2022-03-15,,Active,4.7,4,4 - Exceeds Expectations
+EMP1424,Customer Support,Customer Success Specialist,Male,26,20-29,57200,2022-11-29,,Active,4.0,4,4 - Exceeds Expectations
+EMP1425,Operations,Supply Chain Analyst,Female,39,30-39,82700,2024-11-22,,Active,2.0,4,4 - Exceeds Expectations
+EMP1426,Customer Support,Senior Support Agent,Male,52,50+,57600,2019-06-10,2026-02-09,Left,6.7,2,2 - Below Expectations
+EMP1427,Sales,Sales Director,Male,48,40-49,140900,2024-11-13,,Active,2.0,3,3 - Meets Expectations
+EMP1428,Finance,Financial Analyst,Male,24,20-29,71800,2021-11-25,,Active,5.0,5,5 - Outstanding
+EMP1429,Finance,Junior Accountant,Female,26,20-29,62600,2018-02-20,,Active,8.8,3,3 - Meets Expectations
+EMP1430,Engineering,Senior Software Engineer,Female,52,50+,112100,2018-07-21,,Active,8.4,3,3 - Meets Expectations
+EMP1431,Human Resources,HR Manager,Male,41,40-49,108000,2024-02-19,,Active,2.8,3,3 - Meets Expectations
+EMP1432,Marketing,Digital Marketing Specialist,Male,24,20-29,55100,2021-04-26,2022-02-24,Left,0.8,1,1 - Needs Improvement
+EMP1433,Engineering,Software Engineer,Female,27,20-29,82900,2024-02-23,,Active,2.8,5,5 - Outstanding
+EMP1434,Sales,Sales Director,Female,51,50+,122000,2022-11-06,,Active,4.1,5,5 - Outstanding
+EMP1435,Finance,Financial Analyst,Male,32,30-39,70700,2020-02-22,,Active,6.8,3,3 - Meets Expectations
+EMP1436,Finance,Senior Accountant,Female,38,30-39,79800,2019-02-01,,Active,7.8,1,1 - Needs Improvement
+EMP1437,Marketing,Digital Marketing Specialist,Male,22,20-29,68000,2018-12-29,,Active,7.9,3,3 - Meets Expectations
+EMP1438,Customer Support,Senior Support Agent,Male,35,30-39,53600,2025-03-03,2025-09-27,Left,0.6,3,3 - Meets Expectations
+EMP1439,Sales,Business Development Manager,Male,57,50+,102400,2019-01-13,,Active,7.9,4,4 - Exceeds Expectations
+EMP1440,Sales,Business Development Manager,Male,43,40-49,87900,2020-12-18,,Active,6.0,3,3 - Meets Expectations
+EMP1441,Marketing,Content Strategist,Male,44,40-49,71900,2019-02-05,,Active,7.8,2,2 - Below Expectations
+EMP1442,Customer Support,Senior Support Agent,Female,55,50+,60700,2023-11-15,,Active,3.0,3,3 - Meets Expectations
+EMP1443,Finance,Finance Manager,Female,36,30-39,129200,2021-05-13,,Active,5.6,2,2 - Below Expectations
+EMP1444,Operations,Supply Chain Analyst,Male,46,40-49,74700,2019-12-14,,Active,7.0,5,5 - Outstanding
+EMP1445,Engineering,Software Engineer,Male,35,30-39,83100,2025-09-03,,Active,1.2,3,3 - Meets Expectations
+EMP1446,Operations,Operations Analyst,Male,45,40-49,64200,2018-12-27,,Active,7.9,3,3 - Meets Expectations
+EMP1447,Sales,Account Manager,Female,58,50+,98600,2018-02-24,,Active,8.8,4,4 - Exceeds Expectations
+EMP1448,Customer Support,Support Team Lead,Male,33,30-39,69900,2024-05-13,,Active,2.6,3,3 - Meets Expectations
+EMP1449,Finance,Junior Accountant,Female,22,20-29,57400,2024-01-07,,Active,2.9,5,5 - Outstanding
+EMP1450,Sales,Business Development Manager,Female,44,40-49,87500,2019-12-11,2024-09-10,Left,4.8,3,3 - Meets Expectations
+EMP1451,Engineering,Senior Software Engineer,Female,30,30-39,143100,2021-01-09,2024-09-01,Left,3.6,5,5 - Outstanding
+EMP1452,Sales,Business Development Manager,Female,50,50+,91400,2020-07-26,,Active,6.3,2,2 - Below Expectations
+EMP1453,Sales,Account Manager,Male,42,40-49,89800,2025-04-02,,Active,1.7,2,2 - Below Expectations
+EMP1454,Finance,Finance Manager,Female,53,50+,131800,2022-03-16,,Active,4.7,4,4 - Exceeds Expectations
+EMP1455,Engineering,Senior Software Engineer,Female,41,40-49,120900,2023-11-22,2024-09-04,Left,0.8,4,4 - Exceeds Expectations
+EMP1456,Finance,Financial Analyst,Female,29,20-29,65100,2023-02-17,,Active,3.8,2,2 - Below Expectations
+EMP1457,Engineering,Senior Software Engineer,Female,45,40-49,138000,2025-02-19,,Active,1.8,5,5 - Outstanding
+EMP1458,Engineering,Data Analyst,Female,27,20-29,93500,2023-05-02,,Active,3.6,3,3 - Meets Expectations
+EMP1459,Engineering,Senior Software Engineer,Female,51,50+,117900,2021-03-17,2026-03-29,Left,5.0,1,1 - Needs Improvement
+EMP1460,Customer Support,Senior Support Agent,Female,49,40-49,55400,2025-08-11,,Active,1.3,3,3 - Meets Expectations
+EMP1461,Customer Support,Support Specialist,Male,26,20-29,48600,2019-12-15,2023-01-11,Left,3.1,4,4 - Exceeds Expectations
+EMP1462,Customer Support,Customer Success Specialist,Female,44,40-49,73100,2021-02-05,,Active,5.8,3,3 - Meets Expectations
+EMP1463,Sales,Account Manager,Male,38,30-39,92200,2023-11-07,,Active,3.1,4,4 - Exceeds Expectations
+EMP1464,Engineering,QA Engineer,Non-Binary,52,50+,87600,2022-03-17,,Active,4.7,3,3 - Meets Expectations
+EMP1465,Sales,Sales Representative,Male,32,30-39,54100,2025-03-12,,Active,1.7,3,3 - Meets Expectations
+EMP1466,Operations,Operations Analyst,Male,38,30-39,87100,2020-09-15,,Active,6.2,5,5 - Outstanding
+EMP1467,Marketing,Marketing Manager,Female,50,50+,95200,2018-04-19,,Active,8.6,3,3 - Meets Expectations
+EMP1468,Engineering,Data Analyst,Male,45,40-49,66200,2024-07-20,,Active,2.4,4,4 - Exceeds Expectations
+EMP1469,Engineering,DevOps Engineer,Female,43,40-49,130000,2025-03-03,,Active,1.7,4,4 - Exceeds Expectations
+EMP1470,Operations,Operations Analyst,Female,48,40-49,83500,2024-04-09,2024-11-16,Left,0.6,3,3 - Meets Expectations
+EMP1471,Operations,Supply Chain Analyst,Female,50,50+,71000,2025-05-08,,Active,1.6,2,2 - Below Expectations
+EMP1472,Operations,Operations Analyst,Male,50,50+,72900,2022-03-07,,Active,4.7,3,3 - Meets Expectations
+EMP1473,Finance,Finance Manager,Male,49,40-49,102700,2023-04-23,,Active,3.6,5,5 - Outstanding
+EMP1474,Finance,Finance Manager,Female,39,30-39,101500,2019-09-14,,Active,7.2,2,2 - Below Expectations
+EMP1475,Sales,Sales Director,Female,43,40-49,129400,2021-07-23,,Active,5.4,4,4 - Exceeds Expectations
+EMP1476,Engineering,Senior Software Engineer,Female,34,30-39,132500,2025-02-15,,Active,1.8,2,2 - Below Expectations
+EMP1477,Engineering,Software Engineer,Female,27,20-29,110100,2018-12-31,,Active,7.9,2,2 - Below Expectations
+EMP1478,Sales,Business Development Manager,Female,41,40-49,85300,2018-06-08,,Active,8.5,3,3 - Meets Expectations
+EMP1479,Human Resources,HR Generalist,Female,38,30-39,64200,2018-03-19,,Active,8.7,4,4 - Exceeds Expectations
+EMP1480,Engineering,DevOps Engineer,Female,31,30-39,103400,2019-03-01,,Active,7.8,3,3 - Meets Expectations
+EMP1481,Engineering,Junior Software Engineer,Male,25,20-29,72900,2023-11-06,,Active,3.1,3,3 - Meets Expectations
+EMP1482,Finance,Financial Analyst,Male,50,50+,80100,2022-01-15,,Active,4.9,4,4 - Exceeds Expectations
+EMP1483,Finance,Finance Manager,Male,36,30-39,106600,2020-05-19,,Active,6.5,4,4 - Exceeds Expectations
+EMP1484,Engineering,Senior Software Engineer,Female,54,50+,114400,2022-03-21,,Active,4.7,4,4 - Exceeds Expectations
+EMP1485,Customer Support,Support Specialist,Female,23,20-29,48800,2019-03-23,2020-10-07,Left,1.5,4,4 - Exceeds Expectations
+EMP1486,Sales,Business Development Manager,Male,37,30-39,116100,2019-09-24,,Active,7.2,3,3 - Meets Expectations
+EMP1487,Engineering,Data Analyst,Female,43,40-49,82000,2021-01-14,,Active,5.9,4,4 - Exceeds Expectations
+EMP1488,Sales,Sales Representative,Female,41,40-49,48900,2021-03-07,2022-07-16,Left,1.4,2,2 - Below Expectations
+EMP1489,Customer Support,Customer Success Specialist,Female,28,20-29,63700,2022-08-10,2025-08-20,Left,3.0,3,3 - Meets Expectations
+EMP1490,Finance,Finance Manager,Male,29,20-29,98800,2025-07-18,2026-08-05,Left,1.0,2,2 - Below Expectations
+EMP1491,Operations,Supply Chain Analyst,Female,46,40-49,76800,2018-11-08,2021-12-20,Left,3.1,4,4 - Exceeds Expectations
+EMP1492,Operations,Operations Manager,Non-Binary,38,30-39,105300,2023-03-21,,Active,3.7,2,2 - Below Expectations
+EMP1493,Finance,Senior Accountant,Male,50,50+,82200,2022-10-15,,Active,4.1,4,4 - Exceeds Expectations
+EMP1494,Marketing,Content Strategist,Male,26,20-29,71700,2025-04-08,,Active,1.6,2,2 - Below Expectations
+EMP1495,Sales,Sales Director,Male,52,50+,126100,2022-03-11,,Active,4.7,4,4 - Exceeds Expectations
+EMP1496,Sales,Business Development Manager,Male,41,40-49,116300,2022-09-28,,Active,4.2,4,4 - Exceeds Expectations
+EMP1497,Engineering,DevOps Engineer,Female,52,50+,105400,2019-03-05,,Active,7.7,3,3 - Meets Expectations
+EMP1498,Marketing,Marketing Manager,Male,41,40-49,109500,2024-11-13,,Active,2.0,1,1 - Needs Improvement
+EMP1499,Marketing,Digital Marketing Specialist,Male,37,30-39,57700,2022-08-16,2026-07-17,Left,3.9,3,3 - Meets Expectations
+EMP1500,Sales,Sales Director,Female,47,40-49,157000,2020-07-10,,Active,6.4,5,5 - Outstanding
